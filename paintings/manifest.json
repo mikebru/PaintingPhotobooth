@@ -1,0 +1,19 @@
+{
+  "paintings": [
+    {
+      "id": "american-gothic",
+      "title": "American Gothic",
+      "src": "paintings/american-gothic.png"
+    },
+    {
+      "id": "girl-with-pearl-earring",
+      "title": "Girl with a Pearl Earring",
+      "src": "paintings/girl-with-pearl-earring.png"
+    },
+    {
+      "id": "mona-lisa",
+      "title": "Mona Lisa",
+      "src": "paintings/mona-lisa.png"
+    }
+  ]
+}

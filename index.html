@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Face Swap Photobooth</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="welcome-screen" class="screen active">
+        <h1>Welcome to Art Face Swap</h1>
+        <p>Transform yourself into a masterpiece!</p>
+        <button id="start-btn">Start</button>
+    </div>
+
+    <div id="select-painting-screen" class="screen">
+        <h2>Choose Your Painting</h2>
+        <div id="paintings-grid" class="paintings-grid"></div>
+        <button id="back-to-welcome">Back</button>
+    </div>
+
+    <div id="camera-screen" class="screen">
+        <h2>Position Your Face in the Painting</h2>
+        <div class="stage">
+            <canvas id="live-canvas"></canvas>
+            <div id="countdown" class="countdown" aria-live="polite" aria-atomic="true"></div>
+            <div id="flash" class="flash" aria-hidden="true"></div>
+        </div>
+        <div class="controls">
+            <button id="capture-btn">Capture</button>
+            <button id="back-to-select">Back</button>
+        </div>
+    </div>
+
+    <div id="preview-screen" class="screen">
+        <h2>Your Masterpiece</h2>
+        <div id="composite-container">
+            <img id="painting-img" src="" alt="Painting">
+            <img id="face-img" src="" alt="Your Face" class="face-overlay">
+        </div>
+        <div class="controls">
+            <button id="download-btn">Download</button>
+            <button id="try-again-btn">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
